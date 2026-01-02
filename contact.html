@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact GreenHaven Agri & Supply | Request Quote & Compliance Documents</title>
+    <meta name="description" content="Contact GreenHaven Agri & Supply for tender quotations, compliance documentation, and agricultural supply enquiries. Physical address, phone, email, and business hours.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-wrapper">
+                <div class="logo-container">
+                    <div class="logo">
+                        <span class="logo-icon"><i class="fas fa-leaf"></i></span>
+                        <div class="logo-text">
+                            <h1 class="company-name">GreenHaven Agri & Supply</h1>
+                            <p class="company-tagline">Growing Sustainable Value</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link">Products & Services</a></li>
+                        <li class="nav-item"><a href="markets.html" class="nav-link">Markets We Serve</a></li>
+                        <li class="nav-item"><a href="compliance.html" class="nav-link">Compliance</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link active">Contact Us</a></li>
+                    </ul>
+                    <a href="contact.html#quote" class="btn btn-primary cta-button">Request Quote</a>
+                    <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Contact Us</h1>
+            <p class="page-subtitle">Get in touch for tender quotations, compliance documents, and agricultural supply enquiries</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2 class="form-title" id="quote">Request a Quote or Information</h2>
+                    <p class="form-subtitle">Complete the form below for tender quotations, compliance documentation, or general enquiries. We respond within 24 business hours.</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="organization">Organization *</label>
+                            <input type="text" id="organization" name="organization" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="enquiryType">Enquiry Type *</label>
+                            <select id="enquiryType" name="enquiryType" required>
+                                <option value="">Please select...</option>
+                                <option value="tender">Tender Quotation</option>
+                                <option value="compliance">Compliance Documents</option>
+                                <option value="products">Product/Service Information</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="other">Other Enquiry</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group" id="documents">
+                            <label>Documents Requested (if applicable)</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="documents[]" value="bbbee">
+                                    <span>B-BBEE Certificate</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="documents[]" value="tax">
+                                    <span>Tax Clearance Certificate</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="documents[]" value="cipc">
+                                    <span>CIPC Registration</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="documents[]" value="coida">
+                                    <span>COIDA Compliance</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="documents[]" value="safety">
+                                    <span>Health & Safety Compliance</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="documents[]" value="company">
+                                    <span>Company Profile</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Please provide details about your enquiry, including any tender numbers, product requirements, or specific information needed..."></textarea>
+                        </div>
+                        
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-primary btn-large">Submit Enquiry</button>
+                        </div>
+                        
+                        <div class="form-notice">
+                            <p><i class="fas fa-info-circle"></i> All enquiries are treated confidentially. For urgent tender-related enquiries, please call our offices directly.</p>
+                        </div>
+                    </form>
+                    
+                    <div id="formSuccess" class="form-success" style="display: none;">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>Enquiry Submitted Successfully</h3>
+                        <p>Thank you for contacting GreenHaven Agri & Supply. We have received your enquiry and will respond within 24 business hours.</p>
+                        <p>For urgent matters, please call us at <strong>+27 12 345 6789</strong>.</p>
+                    </div>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="contact-info-container">
+                    <div class="contact-info-card">
+                        <h2 class="contact-info-title">Contact Information</h2>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Physical Address</h3>
+                                <p>123 Agricultural Park<br>Farming District, 0028<br>South Africa</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Phone & Fax</h3>
+                                <p>Tel: +27 12 345 6789<br>Fax: +27 12 345 6790<br>Emergency: +27 82 123 4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email Addresses</h3>
+                                <p>General: info@greenhavenagri.co.za<br>Tenders: tenders@greenhavenagri.co.za<br>Compliance: compliance@greenhavenagri.co.za</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Business Hours</h3>
+                                <p>Monday - Friday: 8:00 - 17:00<br>Saturday: 8:00 - 13:00<br>Sunday & Public Holidays: Closed</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>WhatsApp Business</h3>
+                                <p>Click to chat for quick enquiries:</p>
+                                <a href="https://wa.me/27123456789?text=Hello%20GreenHaven%20Agri%20%26%20Supply,%20I%20have%20an%20enquiry" class="btn btn-whatsapp" target="_blank">
+                                    <i class="fab fa-whatsapp"></i> Message via WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="map-container">
+                        <h3>Location Map</h3>
+                        <div class="map-embed">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3586.189754365516!2d28.03421531502856!3d-26.003734983536702!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9573b5e7d5c8a1%3A0x5e8e4d7f8f4d7f8f!2sAgricultural%20Park%2C%20Pretoria%2C%200028!5e0!3m2!1sen!2sza!4v1681234567890!5m2!1sen!2sza" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments & Contacts -->
+    <section class="departments">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Key Departments & Contacts</h2>
+                <p class="section-subtitle">Direct contacts for specific enquiry types</p>
+            </div>
+            
+            <div class="departments-grid">
+                <div class="department-card">
+                    <div class="department-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3 class="department-title">Tender Office</h3>
+                    <p class="department-contact">Email: tenders@greenhavenagri.co.za<br>Phone: +27 12 345 6789 (Ext. 101)</p>
+                    <p class="department-description">For all tender-related enquiries, quotations, and submission requirements.</p>
+                </div>
+                
+                <div class="department-card">
+                    <div class="department-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3 class="department-title">Compliance Department</h3>
+                    <p class="department-contact">Email: compliance@greenhavenagri.co.za<br>Phone: +27 12 345 6789 (Ext. 102)</p>
+                    <p class="department-description">For B-BBEE certificates, tax clearance, and all compliance documentation.</p>
+                </div>
+                
+                <div class="department-card">
+                    <div class="department-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="department-title">Sales & Procurement</h3>
+                    <p class="department-contact">Email: sales@greenhavenagri.co.za<br>Phone: +27 12 345 6789 (Ext. 103)</p>
+                    <p class="department-description">For product enquiries, pricing, and order placement.</p>
+                </div>
+                
+                <div class="department-card">
+                    <div class="department-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="department-title">Logistics & Distribution</h3>
+                    <p class="department-contact">Email: logistics@greenhavenagri.co.za<br>Phone: +27 12 345 6789 (Ext. 104)</p>
+                    <p class="department-description">For delivery schedules, tracking, and distribution enquiries.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Policy -->
+    <section id="privacy" class="privacy-policy">
+        <div class="container">
+            <div class="privacy-content">
+                <h2 class="section-title">Privacy & Data Protection</h2>
+                <p>GreenHaven Agri & Supply (Pty) Ltd is committed to protecting your privacy and personal information. Information submitted through this contact form is used solely for the purpose of responding to your enquiry and will not be shared with third parties without your consent, except as required by law.</p>
+                <p>We comply with the Protection of Personal Information Act (POPIA) and maintain appropriate security measures to protect your data. For more information about how we handle personal information, please contact our Compliance Department.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><i class="fas fa-leaf"></i></span>
+                        <div class="footer-logo-text">
+                            <h3>GreenHaven Agri & Supply</h3>
+                            <p>Growing Sustainable Value</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        A trusted agricultural supply partner for government departments, municipalities, and corporate clients. Fully compliant and tender-ready.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Products & Services</a></li>
+                        <li><a href="compliance.html">Compliance</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Agricultural Park, Farming District, 0028</p>
+                        <p><i class="fas fa-phone"></i> +27 12 345 6789</p>
+                        <p><i class="fas fa-envelope"></i> info@greenhavenagri.co.za</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 8:00-17:00 | Sat: 8:00-13:00</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="compliance.html">Compliance Certifications</a></li>
+                        <li><a href="compliance.html#bbbee">B-BBEE Certificate</a></li>
+                        <li><a href="compliance.html#cipc">CIPC Registration</a></li>
+                        <li><a href="contact.html#privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> GreenHaven Agri & Supply (Pty) Ltd. All rights reserved. Reg. No. 2023/123456/07</p>
+                <p class="footer-motto">Growing Sustainable Value</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
